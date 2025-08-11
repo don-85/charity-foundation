@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Uganda Compassion Project</title>
+    <!-- Use the Inter font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .bg-hero {
+            /* Using a placeholder image for the hero section */
+            background-image: url('https://placehold.co/1920x1080/0d9488/ffffff?text=Charity+Foundation+in+Uganda');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header and Navigation -->
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex items-center justify-between">
+            <!-- Logo/Charity Name -->
+            <a href="#" class="flex items-center space-x-2">
+                <span class="text-3xl font-bold text-teal-600">UCP</span>
+                <span class="text-xl font-semibold text-gray-700 hidden md:block">Uganda Compassion Project</span>
+            </a>
+
+            <!-- Mobile menu button -->
+            <div class="md:hidden">
+                <button id="menu-button" class="text-gray-600 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Navigation Links (Desktop) -->
+            <div class="hidden md:flex space-x-6 items-center">
+                <a href="#about" class="text-gray-600 hover:text-teal-600 transition duration-300">About Us</a>
+                <a href="#mission" class="text-gray-600 hover:text-teal-600 transition duration-300">Our Mission</a>
+                <a href="#impact" class="text-gray-600 hover:text-teal-600 transition duration-300">Our Impact</a>
+                <a href="#contact" class="text-gray-600 hover:text-teal-600 transition duration-300">Contact</a>
+                <a href="#donate"
+                    class="px-6 py-2 bg-teal-600 text-white rounded-full shadow-lg hover:bg-teal-700 transition duration-300">Donate
+                    Now</a>
+            </div>
+        </nav>
+
+        <!-- Mobile Menu (initially hidden) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-md">
+            <a href="#about" class="block px-6 py-3 text-gray-600 hover:bg-gray-100 transition duration-300">About
+                Us</a>
+            <a href="#mission" class="block px-6 py-3 text-gray-600 hover:bg-gray-100 transition duration-300">Our
+                Mission</a>
+            <a href="#impact" class="block px-6 py-3 text-gray-600 hover:bg-gray-100 transition duration-300">Our
+                Impact</a>
+            <a href="#contact"
+                class="block px-6 py-3 text-gray-600 hover:bg-gray-100 transition duration-300">Contact</a>
+            <a href="#donate"
+                class="block px-6 py-3 text-white bg-teal-600 text-center hover:bg-teal-700 transition duration-300">Donate
+                Now</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="bg-hero h-screen flex items-center justify-center text-white text-center" id="home">
+            <div class="bg-black bg-opacity-50 p-8 rounded-lg max-w-2xl mx-auto backdrop-blur-sm">
+                <h1 class="text-4xl md:text-6xl font-extrabold mb-4 leading-tight">Empowering Under-served Communities
+                    in Uganda</h1>
+                <p class="text-lg md:text-xl mb-8">Join us in our mission to bring hope, education, and health to those
+                    who need it most.</p>
+                <a href="#donate"
+                    class="px-8 py-4 bg-teal-600 text-white font-bold text-lg rounded-full shadow-lg hover:bg-teal-700 transform hover:scale-105 transition duration-300">Make
+                    a Difference Today</a>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section class="py-20 bg-white" id="about">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl font-bold text-center text-gray-800 mb-4">About the Uganda Compassion Project</h2>
+                <p class="text-lg text-center text-gray-600 max-w-3xl mx-auto mb-12">
+                    Founded in Kampala, the Uganda Compassion Project is dedicated to creating a better future for
+                    under-served communities across Uganda. We believe that every individual deserves access to basic
+                    necessities and opportunities to thrive.
+                </p>
+                <div class="md:flex md:space-x-8 items-center">
+                    <div class="md:w-1/2 mb-8 md:mb-0">
+                        <img src="https://placehold.co/600x400/10b981/ffffff?text=About+Us"
+                            alt="Ugandan children smiling" class="rounded-xl shadow-xl w-full h-auto object-cover">
+                    </div>
+                    <div class="md:w-1/2 space-y-6">
+                        <p class="text-gray-700 text-lg leading-relaxed">
+                            For over a decade, we have been working hand-in-hand with local leaders and community
+                            members to address critical challenges such as lack of access to clean water, quality
+                            education, and healthcare. Our approach is holistic and sustainable, empowering communities
+                            to take charge of their own development.
+                        </p>
+                        <p class="text-gray-700 text-lg leading-relaxed">
+                            Through your support, we build schools, establish clean water sources, and provide essential
+                            medical supplies. We are more than just a charity; we are a partner in progress, fostering
+                            resilience and creating lasting change.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Mission Section -->
+        <section class="py-20 bg-gray-100" id="mission">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Our Mission & Vision</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto mb-12">
+                    Our work is guided by a clear set of principles focused on community empowerment and sustainable
+                    impact.
+                </p>
+                <div class="grid md:grid-cols-2 gap-8 text-left">
+                    <!-- Mission Card -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg border-l-4 border-teal-600">
+                        <h3 class="text-2xl font-bold text-teal-600 mb-4">Our Mission</h3>
+                        <p class="text-gray-700 leading-relaxed">
+                            To empower under-served communities in Uganda by providing access to essential resources,
+                            fostering self-reliance, and promoting sustainable development through collaborative,
+                            grassroots initiatives.
+                        </p>
+                    </div>
+                    <!-- Vision Card -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg border-l-4 border-teal-600">
+                        <h3 class="text-2xl font-bold text-teal-600 mb-4">Our Vision</h3>
+                        <p class="text-gray-700 leading-relaxed">
+                            A future where all Ugandans, regardless of their location or circumstance, have the
+                            opportunity to lead healthy, educated, and prosperous lives.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Impact / What We Do Section -->
+        <section class="py-20 bg-white" id="impact">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl font-bold text-center text-gray-800 mb-4">Making a Tangible Impact</h2>
+                <p class="text-lg text-center text-gray-600 max-w-3xl mx-auto mb-12">
+                    We focus on key areas to create lasting change and improve quality of life.
+                </p>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Education Card -->
+                    <div
+                        class="bg-gray-100 rounded-xl shadow-md overflow-hidden transition duration-300 hover:shadow-xl transform hover:-translate-y-1">
+                        <img src="https://placehold.co/400x300/e2e8f0/64748b?text=Education"
+                            alt="Children in a classroom" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold text-teal-600 mb-2">Education</h3>
+                            <p class="text-gray-700">We build and equip schools, provide scholarships, and support
+                                teachers to ensure every child has access to quality education.</p>
+                        </div>
+                    </div>
+                    <!-- Health Card -->
+                    <div
+                        class="bg-gray-100 rounded-xl shadow-md overflow-hidden transition duration-300 hover:shadow-xl transform hover:-translate-y-1">
+                        <img src="https://placehold.co/400x300/e2e8f0/64748b?text=Health" alt="Health clinic"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold text-teal-600 mb-2">Health & Wellness</h3>
+                            <p class="text-gray-700">We provide medical outreach, health education, and supply clinics
+                                with essential medicines to improve community health.</p>
+                        </div>
+                    </div>
+                    <!-- Water & Sanitation Card -->
+                    <div
+                        class="bg-gray-100 rounded-xl shadow-md overflow-hidden transition duration-300 hover:shadow-xl transform hover:-translate-y-1">
+                        <img src="https://placehold.co/400x300/e2e8f0/64748b?text=Water" alt="Community water pump"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold text-teal-600 mb-2">Clean Water</h3>
+                            <p class="text-gray-700">We install boreholes and sanitation facilities, ensuring
+                                communities have access to safe, clean drinking water for a healthier life.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action / Donate Section -->
+        <section class="py-20 bg-teal-600 text-white" id="donate">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Your Contribution Changes Lives</h2>
+                <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">
+                    Every donation, no matter the size, helps us continue our vital work in Uganda.
+                    Together, we can build a brighter future.
+                </p>
+                <a href="#"
+                    class="px-10 py-5 bg-white text-teal-600 font-extrabold text-xl rounded-full shadow-lg hover:bg-gray-100 transform hover:scale-105 transition duration-300">
+                    Donate Now
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-300 py-12" id="contact">
+        <div class="container mx-auto px-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- About -->
+            <div>
+                <h3 class="text-2xl font-bold text-white mb-4">UCP</h3>
+                <p class="text-sm">The Uganda Compassion Project is a non-profit organization dedicated to empowering
+                    under-served communities through sustainable development initiatives.</p>
+            </div>
+            <!-- Quick Links -->
+            <div>
+                <h3 class="text-lg font-semibold text-white mb-4">Quick Links</h3>
+                <ul class="space-y-2">
+                    <li><a href="#about" class="hover:text-teal-600 transition duration-300">About Us</a></li>
+                    <li><a href="#mission" class="hover:text-teal-600 transition duration-300">Our Mission</a></li>
+                    <li><a href="#impact" class="hover:text-teal-600 transition duration-300">Our Impact</a></li>
+                    <li><a href="#contact" class="hover:text-teal-600 transition duration-300">Contact</a></li>
+                </ul>
+            </div>
+            <!-- Contact Info -->
+            <div>
+                <h3 class="text-lg font-semibold text-white mb-4">Contact Info</h3>
+                <ul class="space-y-2 text-sm">
+                    <li>Kampala, Uganda</li>
+                    <li>Email: support@ugandacompassion.org</li>
+                    <li>Phone: +256 750 677 378</li>
+                </ul>
+            </div>
+            <!-- Social Media -->
+            <div>
+                <h3 class="text-lg font-semibold text-white mb-4">Follow Us</h3>
+                <div class="flex space-x-4 text-2xl">
+                    <a href="#" class="hover:text-teal-600 transition duration-300">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 2C6.477 2 2 6.477 2 12c0 4.991 3.656 9.124 8.438 9.878v-6.987h-2.146v-2.891h2.146V9.69c0-2.115 1.277-3.27 3.178-3.27 0.916 0 1.942 0.164 1.942 0.164v2.09h-1.077c-1.054 0-1.385 0.654-1.385 1.328v1.545h2.327l-0.373 2.891h-1.954V21.878C18.344 21.124 22 16.991 22 12c0-5.523-4.477-10-10-10z">
+                            </path>
+                        </svg>
+                    </a>
+                    <a href="#" class="hover:text-teal-600 transition duration-300">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M22.46 6c-0.81 0.36-1.68 0.6-2.59 0.72 0.94-0.56 1.66-1.45 2.01-2.51-0.88 0.52-1.85 0.9-2.88 1.1-0.83-0.88-2.01-1.42-3.32-1.42-2.51 0-4.55 2.04-4.55 4.55 0 0.36 0.04 0.71 0.12 1.05-3.78-0.19-7.14-2-9.4-4.75-0.39 0.67-0.62 1.45-0.62 2.29 0 1.58 0.81 2.98 2.04 3.8-0.75-0.02-1.45-0.23-2.06-0.57 0 0.02 0 0.03 0 0.05 0 2.21 1.57 4.05 3.66 4.47-0.38 0.1-0.78 0.15-1.2 0.15-0.29 0-0.57-0.03-0.84-0.08 0.58 1.81 2.27 3.12 4.28 3.16-1.56 1.22-3.52 1.95-5.65 1.95-0.37 0-0.74-0.02-1.1-0.06 2.02 1.29 4.41 2.04 6.99 2.04 8.39 0 13-6.94 13-12.98 0-0.2-0.01-0.39-0.01-0.58 0.9-0.65 1.67-1.46 2.29-2.39z">
+                            </path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="mt-8 pt-8 border-t border-gray-700 text-center text-sm">
+            &copy; 2024 The Uganda Compassion Project. All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- JavaScript for Mobile Menu -->
+    <script>
+        const menuButton = document.getElementById('menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Hide mobile menu when a link is clicked
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+
+</body>
+
+</html>
